@@ -1,0 +1,44 @@
+# Node.js Dependencies Requirements
+# This file lists the essential Node.js packages and versions
+
+# Core Requirements
+node>=14.0.0
+npm>=6.0.0
+
+# Essential Dependencies (automatically installed via package.json)
+# Vue.js Framework
+vue@^2.7.5
+vue-router@^3.5.4
+
+# Visualization Libraries
+plotly.js@^2.12.1
+cesium@^1.100.0
+d3@^7.6.1
+
+# UI Components
+bootstrap-vue@^2.22.0
+epic-spinners@^1.1.0
+
+# Log Parsing
+dji-log-parser-js@^0.5.4
+
+# Build Tools
+webpack@^5.75.0
+webpack-dev-server@^4.9.3
+babel-loader@~8.2
+vue-loader@^15.10.1
+
+# Linting
+eslint@^7.32.0
+eslint-plugin-vue@^9.8.0
+
+# Testing
+jest@^24.9.0
+vue-jest@^3.0.7
+
+# Development Tools
+cross-env@~5.2
+rimraf@^2.7.1
+
+# Note: Run 'npm install' to install all dependencies from package.json
+# This file is for reference only - actual installation uses package.json
