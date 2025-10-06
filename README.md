@@ -31,9 +31,18 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd UAVLogViewer-master
+# Clone the repository (currently on clean-main branch)
+git clone -b clean-main https://github.com/Chiamakabrowneyes/Aviation-logger.git
+cd Aviation-logger
 ```
+
+**Alternative**: If you prefer SSH:
+```bash
+git clone -b clean-main git@github.com:Chiamakabrowneyes/Aviation-logger.git
+cd Aviation-logger
+```
+
+**Note**: The repository uses the `clean-main` branch as the primary branch to ensure no sensitive data is included in the git history.
 
 ### 2. Install Dependencies
 
